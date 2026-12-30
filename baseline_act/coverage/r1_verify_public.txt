@@ -1,0 +1,40 @@
+Store   : stores\baseline-official-001-public
+Spec    : spec_public  (D:\pai\official\outputs\experiments\baseline-official-001\spec_public.ttl)
+Episodes: 69
+
+[blue_block] x=3.300..3.360  y=0.790..0.850  covered 0/9 cells (>= 5 each)
+
+[green_block] x=3.420..3.480  y=0.790..0.850  covered 0/9 cells (>= 5 each)
+
+[red_block] x=3.360..3.420  y=0.690..0.750  covered 0/9 cells (>= 5 each)
+
+VIOLATION 'blue_block' cell (i=0, j=0) x=[3.3, 3.32] y=[0.79, 0.81] has 0 episode(s); needs at least 5  [spec/spec_public/blue_block_grid/cell/0]
+VIOLATION 'blue_block' cell (i=0, j=1) x=[3.3, 3.32] y=[0.81, 0.83] has 0 episode(s); needs at least 5  [spec/spec_public/blue_block_grid/cell/3]
+VIOLATION 'blue_block' cell (i=0, j=2) x=[3.3, 3.32] y=[0.83, 0.85] has 0 episode(s); needs at least 5  [spec/spec_public/blue_block_grid/cell/6]
+VIOLATION 'blue_block' cell (i=1, j=0) x=[3.32, 3.34] y=[0.79, 0.81] has 0 episode(s); needs at least 5  [spec/spec_public/blue_block_grid/cell/1]
+VIOLATION 'blue_block' cell (i=1, j=1) x=[3.32, 3.34] y=[0.81, 0.83] has 0 episode(s); needs at least 5  [spec/spec_public/blue_block_grid/cell/4]
+VIOLATION 'blue_block' cell (i=1, j=2) x=[3.32, 3.34] y=[0.83, 0.85] has 0 episode(s); needs at least 5  [spec/spec_public/blue_block_grid/cell/7]
+VIOLATION 'blue_block' cell (i=2, j=0) x=[3.34, 3.36] y=[0.79, 0.81] has 2 episode(s); needs at least 5  [spec/spec_public/blue_block_grid/cell/2]
+VIOLATION 'blue_block' cell (i=2, j=1) x=[3.34, 3.36] y=[0.81, 0.83] has 1 episode(s); needs at least 5  [spec/spec_public/blue_block_grid/cell/5]
+VIOLATION 'blue_block' cell (i=2, j=2) x=[3.34, 3.36] y=[0.83, 0.85] has 2 episode(s); needs at least 5  [spec/spec_public/blue_block_grid/cell/8]
+VIOLATION 'green_block' cell (i=0, j=0) x=[3.42, 3.44] y=[0.79, 0.81] has 0 episode(s); needs at least 5  [spec/spec_public/green_block_grid/cell/0]
+          ... and 17 more VIOLATION lines (all of them are in findings/*.ttl in the store)
+WARNING   Episode 0: initial position of 'blue_block' at (3.374786, 0.760085) is outside the required area; it does not count toward coverage  [baseline-official-001-public]
+WARNING   Episode 0: initial position of 'green_block' at (3.289023, 0.902739) is outside the required area; it does not count toward coverage  [baseline-official-001-public]
+WARNING   Episode 0: initial position of 'red_block' at (3.535133, 0.857129) is outside the required area; it does not count toward coverage  [baseline-official-001-public]
+WARNING   Episode 10: initial position of 'blue_block' at (3.438384, 0.796244) is outside the required area; it does not count toward coverage  [baseline-official-001-public]
+WARNING   Episode 10: initial position of 'green_block' at (3.270845, 0.987917) is outside the required area; it does not count toward coverage  [baseline-official-001-public]
+WARNING   Episode 10: initial position of 'red_block' at (3.540605, 0.905154) is outside the required area; it does not count toward coverage  [baseline-official-001-public]
+WARNING   Episode 11: initial position of 'blue_block' at (3.404296, 0.838493) is outside the required area; it does not count toward coverage  [baseline-official-001-public]
+WARNING   Episode 11: initial position of 'green_block' at (3.230927, 0.971389) is outside the required area; it does not count toward coverage  [baseline-official-001-public]
+WARNING   Episode 11: initial position of 'red_block' at (3.499027, 0.854484) is outside the required area; it does not count toward coverage  [baseline-official-001-public]
+WARNING   Episode 12: initial position of 'blue_block' at (3.43714, 0.758477) is outside the required area; it does not count toward coverage  [baseline-official-001-public]
+          ... and 192 more WARNING lines (all of them are in findings/*.ttl in the store)
+
+RESULT: coverage spec NOT met
+
+Findings written to stores\baseline-official-001-public\findings/
+Figures written to stores\baseline-official-001-public\figures/ (3):
+  stores\baseline-official-001-public\figures\spec_public__blue_block.png
+  stores\baseline-official-001-public\figures\spec_public__green_block.png
+  stores\baseline-official-001-public\figures\spec_public__red_block.png

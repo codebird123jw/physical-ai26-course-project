@@ -1,3 +1,5 @@
+> **Course assignment.** This branch (`official-baseline-act`) is a student submission for the Physical AI course project (TAICA, Fall 2026): an ACT baseline with the provided pipeline on Toy Blocks Collection. The submission-specific files and results are described in [baseline_act/README.md](baseline_act/README.md). Everything else is the upstream course code at `60e3e6e`.
+
 # Robot Learning from Evaluation Feedback
 
 This repository provides a simulation-based learning framework for robot manipulation, covering three pick-and-place tasks. It includes tools for recording demonstrations in Isaac Lab using a provided state machine or keyboard teleoperation, verifying collected datasets, training imitation-learning policies with LeRobot, and evaluating trained policies using a provided rollout script.

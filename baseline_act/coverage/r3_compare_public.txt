@@ -1,0 +1,28 @@
+Store   : stores\round3-001-public
+Spec    : spec_public
+Rollout : 20261228-134815  (eval\toy_blocks_collection_eval.py, seed 42)
+Runs    : 50 finished, 39 succeeded
+
+[blue_block] your area x=3.300..3.360 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 5 episodes each
+  covered: 9/9 sampled cells, 50/50 runs (100%)
+  success: 39/50 covered vs 0/0 not covered
+
+[green_block] your area x=3.420..3.480 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 5 episodes each
+  covered: 9/9 sampled cells, 50/50 runs (100%)
+  success: 39/50 covered vs 0/0 not covered
+
+[red_block] your area x=3.360..3.420 y=0.690..0.750, cell 0.02 x 0.02, 3x3 cells, >= 5 episodes each
+  covered: 9/9 sampled cells, 50/50 runs (100%)
+  success: 39/50 covered vs 0/0 not covered
+
+In distribution (covered on every axis: object_pose): 50/50 runs (100%)
+  success 39/50 in distribution vs 0/0 outside
+
+
+RESULT: the dataset covers every rollout run
+
+Findings written to stores\round3-001-public\findings/
+Figures written to stores\round3-001-public\figures\compare/ (3):
+  stores\round3-001-public\figures\compare\spec_public__20261228-134815__blue_block.png
+  stores\round3-001-public\figures\compare\spec_public__20261228-134815__green_block.png
+  stores\round3-001-public\figures\compare\spec_public__20261228-134815__red_block.png

@@ -1,0 +1,29 @@
+Store   : stores\baseline-official-001-rec
+Spec    : spec_rec  (D:\pai\official\outputs\experiments\baseline-official-001\spec_rec.ttl)
+Episodes: 69
+
+[blue_block] x=3.350..3.450  y=0.750..0.850  covered 19/25 cells (>= 2 each)
+
+[green_block] x=3.200..3.300  y=0.900..1.000  covered 17/25 cells (>= 2 each)
+
+[red_block] x=3.450..3.550  y=0.850..0.950  covered 19/25 cells (>= 2 each)
+
+VIOLATION 'blue_block' cell (i=2, j=1) x=[3.39, 3.41] y=[0.77, 0.79] has 1 episode(s); needs at least 2  [spec/spec_rec/blue_block_grid/cell/7]
+VIOLATION 'blue_block' cell (i=2, j=3) x=[3.39, 3.41] y=[0.81, 0.83] has 1 episode(s); needs at least 2  [spec/spec_rec/blue_block_grid/cell/17]
+VIOLATION 'blue_block' cell (i=3, j=1) x=[3.41, 3.43] y=[0.77, 0.79] has 1 episode(s); needs at least 2  [spec/spec_rec/blue_block_grid/cell/8]
+VIOLATION 'blue_block' cell (i=3, j=2) x=[3.41, 3.43] y=[0.79, 0.81] has 1 episode(s); needs at least 2  [spec/spec_rec/blue_block_grid/cell/13]
+VIOLATION 'blue_block' cell (i=4, j=1) x=[3.43, 3.45] y=[0.77, 0.79] has 0 episode(s); needs at least 2  [spec/spec_rec/blue_block_grid/cell/9]
+VIOLATION 'blue_block' cell (i=4, j=4) x=[3.43, 3.45] y=[0.83, 0.85] has 1 episode(s); needs at least 2  [spec/spec_rec/blue_block_grid/cell/24]
+VIOLATION 'green_block' cell (i=0, j=0) x=[3.2, 3.22] y=[0.9, 0.92] has 1 episode(s); needs at least 2  [spec/spec_rec/green_block_grid/cell/0]
+VIOLATION 'green_block' cell (i=1, j=0) x=[3.22, 3.24] y=[0.9, 0.92] has 1 episode(s); needs at least 2  [spec/spec_rec/green_block_grid/cell/1]
+VIOLATION 'green_block' cell (i=1, j=1) x=[3.22, 3.24] y=[0.92, 0.94] has 0 episode(s); needs at least 2  [spec/spec_rec/green_block_grid/cell/6]
+VIOLATION 'green_block' cell (i=2, j=1) x=[3.24, 3.26] y=[0.92, 0.94] has 1 episode(s); needs at least 2  [spec/spec_rec/green_block_grid/cell/7]
+          ... and 10 more VIOLATION lines (all of them are in findings/*.ttl in the store)
+
+RESULT: coverage spec NOT met
+
+Findings written to stores\baseline-official-001-rec\findings/
+Figures written to stores\baseline-official-001-rec\figures/ (3):
+  stores\baseline-official-001-rec\figures\spec_rec__blue_block.png
+  stores\baseline-official-001-rec\figures\spec_rec__green_block.png
+  stores\baseline-official-001-rec\figures\spec_rec__red_block.png

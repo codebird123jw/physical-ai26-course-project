@@ -1,0 +1,29 @@
+Store   : stores\round3-001-public
+Spec    : spec_public  (D:\pai\round2\outputs\experiments\round3-001\spec_public.ttl)
+Episodes: 227
+
+[blue_block] x=3.300..3.360  y=0.790..0.850  covered 9/9 cells (>= 5 each)
+
+[green_block] x=3.420..3.480  y=0.790..0.850  covered 9/9 cells (>= 5 each)
+
+[red_block] x=3.360..3.420  y=0.690..0.750  covered 9/9 cells (>= 5 each)
+
+WARNING   Episode 0: initial position of 'blue_block' at (3.374786, 0.760085) is outside the required area; it does not count toward coverage  [round3-001-public]
+WARNING   Episode 0: initial position of 'green_block' at (3.289023, 0.902739) is outside the required area; it does not count toward coverage  [round3-001-public]
+WARNING   Episode 0: initial position of 'red_block' at (3.535133, 0.857129) is outside the required area; it does not count toward coverage  [round3-001-public]
+WARNING   Episode 100: initial position of 'red_block' at (3.350333, 0.68387) is outside the required area; it does not count toward coverage  [round3-001-public]
+WARNING   Episode 101: initial position of 'blue_block' at (3.300619, 0.852282) is outside the required area; it does not count toward coverage  [round3-001-public]
+WARNING   Episode 101: initial position of 'green_block' at (3.486406, 0.799694) is outside the required area; it does not count toward coverage  [round3-001-public]
+WARNING   Episode 101: initial position of 'red_block' at (3.426928, 0.717012) is outside the required area; it does not count toward coverage  [round3-001-public]
+WARNING   Episode 102: initial position of 'green_block' at (3.480586, 0.840462) is outside the required area; it does not count toward coverage  [round3-001-public]
+WARNING   Episode 102: initial position of 'red_block' at (3.423708, 0.734859) is outside the required area; it does not count toward coverage  [round3-001-public]
+WARNING   Episode 104: initial position of 'green_block' at (3.482018, 0.815666) is outside the required area; it does not count toward coverage  [round3-001-public]
+          ... and 376 more WARNING lines (all of them are in findings/*.ttl in the store)
+
+RESULT: coverage spec met
+
+Findings written to stores\round3-001-public\findings/
+Figures written to stores\round3-001-public\figures/ (3):
+  stores\round3-001-public\figures\spec_public__blue_block.png
+  stores\round3-001-public\figures\spec_public__green_block.png
+  stores\round3-001-public\figures\spec_public__red_block.png

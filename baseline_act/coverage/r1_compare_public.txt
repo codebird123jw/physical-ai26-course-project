@@ -1,0 +1,47 @@
+Store   : stores\baseline-official-001-public
+Spec    : spec_public
+Rollout : 20261228-004342  (eval\toy_blocks_collection_eval.py, seed 42)
+Runs    : 50 finished, 0 succeeded
+
+[blue_block] your area x=3.300..3.360 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 5 episodes each
+  covered: 0/9 sampled cells, 0/50 runs (0%)
+  success: 0/0 covered vs 0/50 not covered
+
+[green_block] your area x=3.420..3.480 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 5 episodes each
+  covered: 0/9 sampled cells, 0/50 runs (0%)
+  success: 0/0 covered vs 0/50 not covered
+
+[red_block] your area x=3.360..3.420 y=0.690..0.750, cell 0.02 x 0.02, 3x3 cells, >= 5 episodes each
+  covered: 0/9 sampled cells, 0/50 runs (0%)
+  success: 0/0 covered vs 0/50 not covered
+
+In distribution (covered on every axis: object_pose): 0/50 runs (0%)
+  success 0/0 in distribution vs 0/50 outside
+
+Record more episodes here (130 more at least; cells with failed rollout runs first):
+  red_block cell (i=1, j=0) x=[3.380, 3.400] y=[0.690, 0.710] centre (3.390, 0.700): has 0, needs 5 more; 10 rollout run(s) started here, 10 failed
+  blue_block cell (i=1, j=1) x=[3.320, 3.340] y=[0.810, 0.830] centre (3.330, 0.820): has 0, needs 5 more; 9 rollout run(s) started here, 9 failed
+  blue_block cell (i=1, j=0) x=[3.320, 3.340] y=[0.790, 0.810] centre (3.330, 0.800): has 0, needs 5 more; 8 rollout run(s) started here, 8 failed
+  blue_block cell (i=0, j=1) x=[3.300, 3.320] y=[0.810, 0.830] centre (3.310, 0.820): has 0, needs 5 more; 8 rollout run(s) started here, 8 failed
+  green_block cell (i=0, j=0) x=[3.420, 3.440] y=[0.790, 0.810] centre (3.430, 0.800): has 0, needs 5 more; 8 rollout run(s) started here, 8 failed
+  green_block cell (i=2, j=1) x=[3.460, 3.480] y=[0.810, 0.830] centre (3.470, 0.820): has 0, needs 5 more; 8 rollout run(s) started here, 8 failed
+  blue_block cell (i=1, j=2) x=[3.320, 3.340] y=[0.830, 0.850] centre (3.330, 0.840): has 0, needs 5 more; 7 rollout run(s) started here, 7 failed
+  green_block cell (i=0, j=1) x=[3.420, 3.440] y=[0.810, 0.830] centre (3.430, 0.820): has 0, needs 5 more; 7 rollout run(s) started here, 7 failed
+  red_block cell (i=1, j=1) x=[3.380, 3.400] y=[0.710, 0.730] centre (3.390, 0.720): has 0, needs 5 more; 7 rollout run(s) started here, 7 failed
+  green_block cell (i=2, j=2) x=[3.460, 3.480] y=[0.830, 0.850] centre (3.470, 0.840): has 0, needs 5 more; 6 rollout run(s) started here, 6 failed
+  red_block cell (i=2, j=0) x=[3.400, 3.420] y=[0.690, 0.710] centre (3.410, 0.700): has 0, needs 5 more; 6 rollout run(s) started here, 6 failed
+  red_block cell (i=2, j=1) x=[3.400, 3.420] y=[0.710, 0.730] centre (3.410, 0.720): has 0, needs 5 more; 6 rollout run(s) started here, 6 failed
+  red_block cell (i=2, j=2) x=[3.400, 3.420] y=[0.730, 0.750] centre (3.410, 0.740): has 0, needs 5 more; 6 rollout run(s) started here, 6 failed
+  green_block cell (i=1, j=0) x=[3.440, 3.460] y=[0.790, 0.810] centre (3.450, 0.800): has 0, needs 5 more; 5 rollout run(s) started here, 5 failed
+          ... and 14 more hint lines (all of them are in findings/*.ttl in the store)
+WARNING   'blue_block': 9 of 9 sampled cell(s) are not covered by the dataset (50 run(s), 50 failed)  [blue_block/cell/(0, 0), blue_block/cell/(1, 0), blue_block/cell/(2, 0) (+6 more)]
+WARNING   'green_block': 9 of 9 sampled cell(s) are not covered by the dataset (50 run(s), 50 failed)  [green_block/cell/(0, 0), green_block/cell/(1, 0), green_block/cell/(2, 0) (+6 more)]
+WARNING   'red_block': 9 of 9 sampled cell(s) are not covered by the dataset (50 run(s), 50 failed)  [red_block/cell/(0, 0), red_block/cell/(1, 0), red_block/cell/(2, 0) (+6 more)]
+
+RESULT: the dataset does NOT cover every rollout run; see above
+
+Findings written to stores\baseline-official-001-public\findings/
+Figures written to stores\baseline-official-001-public\figures\compare/ (3):
+  stores\baseline-official-001-public\figures\compare\spec_public__20261228-004342__blue_block.png
+  stores\baseline-official-001-public\figures\compare\spec_public__20261228-004342__green_block.png
+  stores\baseline-official-001-public\figures\compare\spec_public__20261228-004342__red_block.png

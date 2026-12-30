@@ -1,0 +1,44 @@
+Store   : stores\round2-001-public
+Spec    : spec_public
+Rollout : 20261228-073937  (eval\toy_blocks_collection_eval.py, seed 42)
+Runs    : 50 finished, 35 succeeded
+
+[blue_block] your area x=3.300..3.360 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 5 episodes each
+  covered: 6/9 sampled cells, 29/50 runs (58%)
+  success: 18/29 covered vs 17/21 not covered
+
+[green_block] your area x=3.420..3.480 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 5 episodes each
+  covered: 4/9 sampled cells, 24/50 runs (48%)
+  success: 17/24 covered vs 18/26 not covered
+
+[red_block] your area x=3.360..3.420 y=0.690..0.750, cell 0.02 x 0.02, 3x3 cells, >= 5 episodes each
+  covered: 6/9 sampled cells, 36/50 runs (72%)
+  success: 24/36 covered vs 11/14 not covered
+
+In distribution (covered on every axis: object_pose): 12/50 runs (24%)
+  success 6/12 in distribution vs 29/38 outside
+
+Record more episodes here (21 more at least; cells with failed rollout runs first):
+  green_block cell (i=0, j=1) x=[3.420, 3.440] y=[0.810, 0.830] centre (3.430, 0.820): has 3, needs 2 more; 7 rollout run(s) started here, 5 failed
+  blue_block cell (i=1, j=1) x=[3.320, 3.340] y=[0.810, 0.830] centre (3.330, 0.820): has 4, needs 1 more; 9 rollout run(s) started here, 3 failed
+  red_block cell (i=2, j=2) x=[3.400, 3.420] y=[0.730, 0.750] centre (3.410, 0.740): has 3, needs 2 more; 6 rollout run(s) started here, 2 failed
+  green_block cell (i=0, j=0) x=[3.420, 3.440] y=[0.790, 0.810] centre (3.430, 0.800): has 2, needs 3 more; 8 rollout run(s) started here, 1 failed
+  green_block cell (i=1, j=1) x=[3.440, 3.460] y=[0.810, 0.830] centre (3.450, 0.820): has 3, needs 2 more; 5 rollout run(s) started here, 1 failed
+  green_block cell (i=1, j=2) x=[3.440, 3.460] y=[0.830, 0.850] centre (3.450, 0.840): has 3, needs 2 more; 4 rollout run(s) started here, 1 failed
+  red_block cell (i=0, j=2) x=[3.360, 3.380] y=[0.730, 0.750] centre (3.370, 0.740): has 3, needs 2 more; 5 rollout run(s) started here, 1 failed
+  blue_block cell (i=1, j=0) x=[3.320, 3.340] y=[0.790, 0.810] centre (3.330, 0.800): has 4, needs 1 more; 8 rollout run(s) started here, 1 failed
+  blue_block cell (i=0, j=0) x=[3.300, 3.320] y=[0.790, 0.810] centre (3.310, 0.800): has 3, needs 2 more; 4 rollout run(s) started here, 0 failed
+  green_block cell (i=2, j=0) x=[3.460, 3.480] y=[0.790, 0.810] centre (3.470, 0.800): has 3, needs 2 more; 2 rollout run(s) started here, 0 failed
+  red_block cell (i=0, j=0) x=[3.360, 3.380] y=[0.690, 0.710] centre (3.370, 0.700): has 3, needs 2 more; 3 rollout run(s) started here, 0 failed
+
+WARNING   'blue_block': 3 of 9 sampled cell(s) are not covered by the dataset (21 run(s), 4 failed)  [blue_block/cell/(0, 0), blue_block/cell/(1, 0), blue_block/cell/(1, 1)]
+WARNING   'green_block': 5 of 9 sampled cell(s) are not covered by the dataset (26 run(s), 8 failed)  [green_block/cell/(0, 0), green_block/cell/(2, 0), green_block/cell/(0, 1) (+2 more)]
+WARNING   'red_block': 3 of 9 sampled cell(s) are not covered by the dataset (14 run(s), 3 failed)  [red_block/cell/(0, 0), red_block/cell/(0, 2), red_block/cell/(2, 2)]
+
+RESULT: the dataset does NOT cover every rollout run; see above
+
+Findings written to stores\round2-001-public\findings/
+Figures written to stores\round2-001-public\figures\compare/ (3):
+  stores\round2-001-public\figures\compare\spec_public__20261228-073937__blue_block.png
+  stores\round2-001-public\figures\compare\spec_public__20261228-073937__green_block.png
+  stores\round2-001-public\figures\compare\spec_public__20261228-073937__red_block.png
